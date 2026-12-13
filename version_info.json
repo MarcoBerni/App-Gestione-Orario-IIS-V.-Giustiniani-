@@ -1,6 +1,7 @@
 {
-  "latest_version": "1.0.1",
-  "windows_url": "https://github.com/MarcoBerni/App-Gestione-Orario-IIS-V.-Giustiniani-/releases/download/v1.0.1/Gestione_Orario_IIS_Giustiniani_REV_1_0_1.exe.zip",
-  "mac_intel_url": "https://github.com/MarcoBerni/App-Gestione-Orario-IIS-V.-Giustiniani-/releases/download/v1.0.1/Gestione_Orario_IIS_Giustiniani_REV_1_0_1_MacIntel.zip",
-  "mac_arm_url": "https://github.com/MarcoBerni/App-Gestione-Orario-IIS-V.-Giustiniani-/releases/download/v1.0.1/Gestione_Orario_IIS_Giustiniani_REV_1_0_1_MacARM.zip"
+  "latest_version": "1.0.2",
+    "windows_url": "https://github.com/MarcoBerni/App-Gestione-Orario-IIS-V.-Giustiniani-/releases/download/v1.0.2/Gestione_Orario_IIS_Giustiniani_REV_1_0_2_Windows.zip",
+    "mac_intel_url": "https://github.com/MarcoBerni/App-Gestione-Orario-IIS-V.-Giustiniani-/releases/download/v1.0.2/Gestione_Orario_IIS_Giustiniani_REV_1_0_2_Intel.zip",
+    "mac_arm_url": "https://github.com/MarcoBerni/App-Gestione-Orario-IIS-V.-Giustiniani-/releases/download/v1.0.2/Gestione_Orario_IIS_Giustiniani_REV_1_0_2_ARM.zip",
+    "release_notes": "RECUPERO 1.0.2: sabato e domenica validi per i recuperi (OpenDay, sabati straordinari); TAB 3 scrollabile su schermi piccoli; caption Classi Assenti / Docente Assente."
 }
